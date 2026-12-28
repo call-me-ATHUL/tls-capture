@@ -12,3 +12,6 @@ Rust crate tls-capture
 
 ## Subdirectories (1 indexed in tree)
 - `src/` — Source code → [map](<src/AGENTS.md>)
+
+## Not indexed (generated/dependency/private)
+- `.git/`
